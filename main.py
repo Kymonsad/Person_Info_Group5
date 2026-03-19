@@ -1,5 +1,5 @@
 name = input("Comonsad")
-print("Hello + name")
+print("Hello" + name)
 age = input("Age? ")
 addr = input("City? ")
 print(name + "lives in " + addr)
